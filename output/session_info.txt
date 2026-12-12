@@ -1,0 +1,31 @@
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Korean_Korea.utf8  LC_CTYPE=Korean_Korea.utf8   
+[3] LC_MONETARY=Korean_Korea.utf8 LC_NUMERIC=C                 
+[5] LC_TIME=Korean_Korea.utf8    
+
+time zone: Asia/Seoul
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_3.5.1     forecast_9.0.2    data.table_1.15.4
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.6.5       nlme_3.1-164      cli_3.6.3         rlang_1.2.0      
+ [5] generics_0.1.3    textshaping_0.4.0 labeling_0.4.3    zoo_1.8-12       
+ [9] glue_1.7.0        colorspace_2.1-1  ragg_1.3.2        scales_1.3.0     
+[13] fansi_1.0.6       fracdiff_1.5-3    grid_4.4.1        munsell_0.5.1    
+[17] tibble_3.3.1      lifecycle_1.0.4   compiler_4.4.1    dplyr_1.1.4      
+[21] Rcpp_1.0.12       timeDate_4041.110 pkgconfig_2.0.3   urca_1.3-4       
+[25] farver_2.1.2      systemfonts_1.1.0 lattice_0.22-6    R6_2.5.1         
+[29] tidyselect_1.2.1  utf8_1.2.4        pillar_1.9.0      parallel_4.4.1   
+[33] magrittr_2.0.5    withr_3.0.0       tools_4.4.1       gtable_0.3.5     

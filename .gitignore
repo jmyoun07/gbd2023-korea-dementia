@@ -1,0 +1,14 @@
+# GBD downloads must not be redistributed
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+# Only calculated results are tracked; run run_all.R for the rest
+output/*
+!output/tableS3_decomposition.csv
+!output/tableS5_eapc.csv
+!output/tableS6_arima.csv
+!output/projection_paths.csv
+!output/verification.csv
+!output/session_info.txt
+.Rhistory
+.RData
