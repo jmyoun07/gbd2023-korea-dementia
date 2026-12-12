@@ -6,6 +6,8 @@ authors:
   - family-names: Youn
     given-names: Bo-Young
     affiliation: "Daejeon University"
+doi: 10.5281/zenodo.25113315
+repository-code: "https://github.com/jmyoun07/gbd2023-korea-dementia"
 version: 1.0.0
 date-released: 2026-12-12
 license: MIT

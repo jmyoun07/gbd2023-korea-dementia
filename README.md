@@ -1,5 +1,7 @@
 # Dementia burden in South Korea, 1990-2023 (GBD 2023): analysis code
 
+Archived version: https://doi.org/10.5281/zenodo.25113315
+
 R code that reproduces the tables in:
 
 > Burden of Alzheimer's disease and other dementias in South Korea, 1990–2023, with decomposition and projections to 2050: an analysis of GBD 2023 estimates. (Manuscript in preparation.)
